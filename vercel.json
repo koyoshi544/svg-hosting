@@ -1,11 +1,1 @@
-{
-    "functions": {
-        "api/**/*.[jt]s": { "runtime": "vercel-deno@1.1.0" }
-    },
-  "routes": [
-    {
-      "src": "/scrapbox.io/(.+)",
-      "dest": "api/svg?url=https://scrapbox.io/api/code/$1"
-    }
-  ]
-}
+{"rewrites":[{"destination":"/api/svg?url=https://scrapbox.io/api/code/:path","source":"/scrapbox.io/:path(.+)"}]}
